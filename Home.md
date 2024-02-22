@@ -47,7 +47,7 @@
    </td>
    <td>TBD
    </td>
-   <td><a href="https://drive.google.com/file/d/13faoCXozvX9IvWz5ZadzK5lDMxPlkJe2/view?usp=drive_link">here</a>
+   <td><a href="https://drive.google.com/file/d/13faoCXozvX9IvWz5ZadzK5lDMxPlkJe2/view?usp=drive_link" target="_blank">here</a>
    </td>
   </tr>
   <tr>
