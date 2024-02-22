@@ -47,7 +47,7 @@
    </td>
    <td>TBD
    </td>
-   <td><a href="https://miro.com/app/board/uXjVNvuUU3w=/?share_link_id=773277918204">here</a>
+   <td><a href="https://drive.google.com/file/d/13faoCXozvX9IvWz5ZadzK5lDMxPlkJe2/view?usp=drive_link">here</a>
    </td>
   </tr>
   <tr>
