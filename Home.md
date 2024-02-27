@@ -57,7 +57,7 @@
    </td>
    <td>Dynamic Programming 1
    </td>
-   <td>TBD
+   <td><a href="https://youtu.be/8b8xBl3RNrA?si=jNxUhFU6WynQfXq3" target="_blank">here</a>
    </td>
    <td><a href="https://drive.google.com/file/d/1aXmAOYb8S6_XLfgGdr-DL3haxlvnk6Qb/view?usp=sharing" target="_blank">here</a>
    </td>
