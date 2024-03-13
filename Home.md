@@ -108,7 +108,8 @@
    </td>
    <td>sliding window 1
    </td>
-   <td>TBD
+   <td><a href="https://miro.com/app/board/uXjVNhbrhng=/?share_link_id=311412104733" target="_blank">here</a>
+
    </td>
    <td>TBD
    </td>
