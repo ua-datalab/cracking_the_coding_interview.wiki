@@ -108,10 +108,12 @@
    </td>
    <td>sliding window 1
    </td>
-   <td><a href="https://miro.com/app/board/uXjVNhbrhng=/?share_link_id=311412104733" target="_blank">here</a>
+   <td>
+<a href="https://arizona.zoom.us/rec/play/lkRo8NzqMYVDlcouEKeqoJKDcxrJt8Rj4jFQABquEMVGAOu73mU46Ji3uluoUlGUT2R8arjo0uLgKV8.OPK2J21KPCLPaoW1?canPlayFromShare=true&from=share_recording_detail&startTime=1710364162000&componentName=rec-play&originRequestUrl=https%3A%2F%2Farizona.zoom.us%2Frec%2Fshare%2FU5t865D_fANEripgck00xJsUqDHKg71Mbkh4lrJjgL2WiRwI6_u3ijL7pc4zg4Su.DP9tfLX5VPNDbzMF%3FstartTime%3D1710364162000" target="_blank">here</a>
 
    </td>
-   <td>TBD
+   <td>
+<a href="https://miro.com/app/board/uXjVNhbrhng=/?share_link_id=311412104733" target="_blank">here</a>
    </td>
   </tr>
   <tr>
